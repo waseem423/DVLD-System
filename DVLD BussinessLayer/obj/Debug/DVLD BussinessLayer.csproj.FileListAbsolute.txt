@@ -1,0 +1,9 @@
+C:\Users\Admin\source\repos\DVLD BussinessLayer\bin\Debug\DVLD BussinessLayer.dll
+C:\Users\Admin\source\repos\DVLD BussinessLayer\bin\Debug\DVLD BussinessLayer.pdb
+C:\Users\Admin\source\repos\DVLD BussinessLayer\bin\Debug\DVLD DataAccessLayer.dll
+C:\Users\Admin\source\repos\DVLD BussinessLayer\bin\Debug\DVLD DataAccessLayer.pdb
+C:\Users\Admin\source\repos\DVLD BussinessLayer\obj\Debug\DVLD BussinessLayer.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\DVLD BussinessLayer\obj\Debug\DVLD BussinessLayer.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\DVLD BussinessLayer\obj\Debug\DVLD Bus.9C5C789B.Up2Date
+C:\Users\Admin\source\repos\DVLD BussinessLayer\obj\Debug\DVLD BussinessLayer.dll
+C:\Users\Admin\source\repos\DVLD BussinessLayer\obj\Debug\DVLD BussinessLayer.pdb

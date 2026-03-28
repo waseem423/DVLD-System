@@ -1,0 +1,288 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\DVLD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|C:\\Users\\Admin\\source\\repos\\DVLD\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|c:\\users\\admin\\source\\repos\\dvld\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|c:\\users\\admin\\source\\repos\\dvld\\localdrivinglicenses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|solutionrelative:localdrivinglicenses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|c:\\users\\admin\\source\\repos\\dvld\\frmnewlocaldrivinglicenseapplications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|solutionrelative:frmnewlocaldrivinglicenseapplications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|C:\\Users\\Admin\\source\\repos\\DVLD\\managedetainlicenseinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|solutionrelative:managedetainlicenseinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|C:\\Users\\Admin\\source\\repos\\DVLD\\managedetainlicenseinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|solutionrelative:managedetainlicenseinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BCECF1D-F8D9-4B49-B323-361A7F936B46}|..\\DVLD BussinessLayer\\DVLD BussinessLayer.csproj|c:\\users\\admin\\source\\repos\\dvld bussinesslayer\\clsdetainedlicensesbussiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D11545A0-C535-4FAF-BEE3-BA893DFC1446}|..\\DVLD DataAccessLayer\\DVLD DataAccessLayer.csproj|c:\\users\\admin\\source\\repos\\dvld dataaccesslayer\\clsdetatinedlicnesedataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D11545A0-C535-4FAF-BEE3-BA893DFC1446}|..\\DVLD DataAccessLayer\\DVLD DataAccessLayer.csproj|c:\\users\\admin\\source\\repos\\dvld dataaccesslayer\\clspeopledataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|C:\\Users\\Admin\\source\\repos\\DVLD\\frmmanageusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|solutionrelative:frmmanageusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|C:\\Users\\Admin\\source\\repos\\DVLD\\detain_license.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|solutionrelative:detain_license.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|C:\\Users\\Admin\\source\\repos\\DVLD\\release detained license.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|solutionrelative:release detained license.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|C:\\Users\\Admin\\source\\repos\\DVLD\\replacefordamagedorlost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|solutionrelative:replacefordamagedorlost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|C:\\Users\\Admin\\source\\repos\\DVLD\\release detained license.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|solutionrelative:release detained license.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|C:\\Users\\Admin\\source\\repos\\DVLD\\detain_license.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|solutionrelative:detain_license.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|C:\\Users\\Admin\\source\\repos\\DVLD\\replacefordamagedorlost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|solutionrelative:replacefordamagedorlost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|C:\\Users\\Admin\\source\\repos\\DVLD\\ctrldetaininfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{86D4A569-BC46-4186-9008-E7888CBC64B6}|DVLD.csproj|solutionrelative:ctrldetaininfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LocalDrivingLicenses.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DVLD\\LocalDrivingLicenses.cs",
+              "RelativeDocumentMoniker": "LocalDrivingLicenses.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DVLD\\LocalDrivingLicenses.cs [Design]",
+              "RelativeToolTip": "LocalDrivingLicenses.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T15:07:14.948Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmNewLocalDrivingLicenseApplications.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DVLD\\frmNewLocalDrivingLicenseApplications.cs",
+              "RelativeDocumentMoniker": "frmNewLocalDrivingLicenseApplications.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DVLD\\frmNewLocalDrivingLicenseApplications.cs [Design]",
+              "RelativeToolTip": "frmNewLocalDrivingLicenseApplications.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T15:06:56.655Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ManageDetainLicenseInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DVLD\\ManageDetainLicenseInfo.cs",
+              "RelativeDocumentMoniker": "ManageDetainLicenseInfo.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DVLD\\ManageDetainLicenseInfo.cs",
+              "RelativeToolTip": "ManageDetainLicenseInfo.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAC8AAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T14:11:29.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmManageUsers.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DVLD\\frmManageUsers.cs",
+              "RelativeDocumentMoniker": "frmManageUsers.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DVLD\\frmManageUsers.cs [Design]",
+              "RelativeToolTip": "frmManageUsers.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T14:05:26.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ManageDetainLicenseInfo.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DVLD\\ManageDetainLicenseInfo.cs",
+              "RelativeDocumentMoniker": "ManageDetainLicenseInfo.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DVLD\\ManageDetainLicenseInfo.cs [Design]",
+              "RelativeToolTip": "ManageDetainLicenseInfo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T14:02:33.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Release Detained License.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DVLD\\Release Detained License.cs",
+              "RelativeDocumentMoniker": "Release Detained License.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DVLD\\Release Detained License.cs",
+              "RelativeToolTip": "Release Detained License.cs",
+              "ViewState": "AQIAADEAAAAAAAAAAAAAAMoAAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T12:05:19.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Release Detained License.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DVLD\\Release Detained License.cs",
+              "RelativeDocumentMoniker": "Release Detained License.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DVLD\\Release Detained License.cs [Design]",
+              "RelativeToolTip": "Release Detained License.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T11:57:18.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DVLD\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DVLD\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AQIAAEUAAAAAAAAAAIA+wFQAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T11:51:37.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DVLD\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DVLD\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T11:52:59.868Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "clsPeopleDataAccess.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DVLD DataAccessLayer\\clsPeopleDataAccess.cs",
+              "RelativeDocumentMoniker": "..\\DVLD DataAccessLayer\\clsPeopleDataAccess.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DVLD DataAccessLayer\\clsPeopleDataAccess.cs",
+              "RelativeToolTip": "..\\DVLD DataAccessLayer\\clsPeopleDataAccess.cs",
+              "ViewState": "AQIAAB0AAAAAAAAAAAAAADEAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:40:09.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Detain_License.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DVLD\\Detain_License.cs",
+              "RelativeDocumentMoniker": "Detain_License.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DVLD\\Detain_License.cs",
+              "RelativeToolTip": "Detain_License.cs",
+              "ViewState": "AQIAALcAAAAAAAAAAAAjwMcAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T09:59:46.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Detain_License.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DVLD\\Detain_License.cs",
+              "RelativeDocumentMoniker": "Detain_License.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DVLD\\Detain_License.cs [Design]",
+              "RelativeToolTip": "Detain_License.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T09:59:41.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "clsDetatinedLicneseDataAccess.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DVLD DataAccessLayer\\clsDetatinedLicneseDataAccess.cs",
+              "RelativeDocumentMoniker": "..\\DVLD DataAccessLayer\\clsDetatinedLicneseDataAccess.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DVLD DataAccessLayer\\clsDetatinedLicneseDataAccess.cs",
+              "RelativeToolTip": "..\\DVLD DataAccessLayer\\clsDetatinedLicneseDataAccess.cs",
+              "ViewState": "AQIAAEsAAAAAAAAAAAAAALgAAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:38:00.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "clsDetainedLicensesBussiness.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DVLD BussinessLayer\\clsDetainedLicensesBussiness.cs",
+              "RelativeDocumentMoniker": "..\\DVLD BussinessLayer\\clsDetainedLicensesBussiness.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DVLD BussinessLayer\\clsDetainedLicensesBussiness.cs",
+              "RelativeToolTip": "..\\DVLD BussinessLayer\\clsDetainedLicensesBussiness.cs",
+              "ViewState": "AQIAAGsAAAAAAAAAAAAAAHkAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:18:23.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ctrlDetainInfo.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DVLD\\ctrlDetainInfo.cs",
+              "RelativeDocumentMoniker": "ctrlDetainInfo.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DVLD\\ctrlDetainInfo.cs [Design]",
+              "RelativeToolTip": "ctrlDetainInfo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:07:56.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ReplaceForDamagedOrLost.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DVLD\\ReplaceForDamagedOrLost.cs",
+              "RelativeDocumentMoniker": "ReplaceForDamagedOrLost.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DVLD\\ReplaceForDamagedOrLost.cs",
+              "RelativeToolTip": "ReplaceForDamagedOrLost.cs",
+              "ViewState": "AQIAANUAAAAAAAAAAAAAAOYAAABbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T10:38:56.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ReplaceForDamagedOrLost.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DVLD\\ReplaceForDamagedOrLost.cs",
+              "RelativeDocumentMoniker": "ReplaceForDamagedOrLost.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DVLD\\ReplaceForDamagedOrLost.cs [Design]",
+              "RelativeToolTip": "ReplaceForDamagedOrLost.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T10:24:30.637Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
